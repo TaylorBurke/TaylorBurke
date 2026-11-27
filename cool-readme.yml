@@ -4,6 +4,3 @@ show: [summary, languages, contributions]
 look:
   style: floating
   color: amber
-cards:
-  languages:
-    hide: [TypeScript, Python, JavaScript, MDX, HTML]
