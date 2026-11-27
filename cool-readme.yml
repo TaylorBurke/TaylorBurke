@@ -4,3 +4,7 @@ show: [summary, languages, contributions]
 look:
   style: floating
   color: amber
+cards:
+  languages:
+    by: size        # raw code size in my and my orgs' repos, forks left out
+    other: false    # six named languages instead of five and "Other"

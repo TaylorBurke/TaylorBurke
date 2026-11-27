@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: TaylorBurke/github-cool-readme@85d8e4bec626abc8ad6841e8c306402a4e406928 # fork of pedrocatalao/github-cool-readme v1.10.0, pinned
+      - uses: TaylorBurke/github-cool-readme@434781683ac020f3dc568ed64a8159ccba4f29ed # fork of pedrocatalao/github-cool-readme v1.10.0 + languages by size, pinned
         with:
           token: ${{ secrets.CARDS_TOKEN }}
           output: ${{ runner.temp }}/cards
