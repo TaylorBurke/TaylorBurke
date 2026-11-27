@@ -1,5 +1,6 @@
 # README cards settings: see https://github.com/TaylorBurke/github-cool-readme#settings
 # Edit by hand; do not run the tool's setup script (see .github/workflows/cool-readme.yml).
+show: [summary, languages, contributions]
 look:
   style: floating
-  color: green
+  color: amber
