@@ -4,14 +4,15 @@ show: [summary, languages, contributions]
 look:
   style: floating
   color: amber
+  size: readme      # cards drawn at the size shown, so the README sets no width and can hide the summary
 cards:
   summary:
-    ring: none      # no active days; the card is cropped to the stats (README width 213)
+    ring: none      # no active days; the card is cropped to the stats (213 wide)
   languages:
     title: Top languages
     by: size        # raw code size in my and my orgs' repos, forks left out
     other: false    # six named languages instead of five and "Other"
-    width: 67       # percent of a full card, no "1/6" counter (README width 269)
+    width: 67       # percent of a full card, no "1/6" counter (269 wide)
   contributions:
     title: Recent collabs
-    width: 75       # no counter, and no month when it doesn't fit (README width 301)
+    width: 75       # no counter, and no month when it doesn't fit (301 wide)
