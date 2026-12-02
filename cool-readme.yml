@@ -5,6 +5,13 @@ look:
   style: floating
   color: amber
 cards:
+  summary:
+    ring: none      # no active days; the card is cropped to the stats (README width 213)
   languages:
+    title: Top languages
     by: size        # raw code size in my and my orgs' repos, forks left out
     other: false    # six named languages instead of five and "Other"
+    width: 67       # percent of a full card, no "1/6" counter (README width 269)
+  contributions:
+    title: Recent collabs
+    width: 75       # no counter, and no month when it doesn't fit (README width 301)
